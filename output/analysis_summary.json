@@ -1,0 +1,195 @@
+{
+  "input_directory": "/tmp/flights",
+  "json_files_processed": 5000,
+  "total_records_processed": 376163,
+  "clean_records": 372362,
+  "dirty_records": 3801,
+  "analysis_runtime_ms": 3588.628,
+  "top_destination_cities_by_arriving_passengers": [
+    {
+      "destination_city": "McAllen",
+      "total_arriving_passengers": 442336,
+      "flight_count": 2495,
+      "average_flight_duration_secs": 33612.35,
+      "p95_flight_duration_secs": 61694.6
+    },
+    {
+      "destination_city": "Tampa",
+      "total_arriving_passengers": 437697,
+      "flight_count": 2477,
+      "average_flight_duration_secs": 33325.49,
+      "p95_flight_duration_secs": 61692.8
+    },
+    {
+      "destination_city": "Pensacola",
+      "total_arriving_passengers": 431619,
+      "flight_count": 2424,
+      "average_flight_duration_secs": 33472.37,
+      "p95_flight_duration_secs": 61625.1
+    },
+    {
+      "destination_city": "Irvine",
+      "total_arriving_passengers": 430467,
+      "flight_count": 2416,
+      "average_flight_duration_secs": 33387.61,
+      "p95_flight_duration_secs": 61329.5
+    },
+    {
+      "destination_city": "Clearwater",
+      "total_arriving_passengers": 429830,
+      "flight_count": 2420,
+      "average_flight_duration_secs": 33332.81,
+      "p95_flight_duration_secs": 61594.35
+    },
+    {
+      "destination_city": "Savannah",
+      "total_arriving_passengers": 429816,
+      "flight_count": 2430,
+      "average_flight_duration_secs": 33118.42,
+      "p95_flight_duration_secs": 61757.5
+    },
+    {
+      "destination_city": "Chesapeake",
+      "total_arriving_passengers": 428876,
+      "flight_count": 2445,
+      "average_flight_duration_secs": 33618.71,
+      "p95_flight_duration_secs": 61937.0
+    },
+    {
+      "destination_city": "Charleston",
+      "total_arriving_passengers": 428271,
+      "flight_count": 2429,
+      "average_flight_duration_secs": 33077.2,
+      "p95_flight_duration_secs": 61380.6
+    },
+    {
+      "destination_city": "Philadelphia",
+      "total_arriving_passengers": 426315,
+      "flight_count": 2428,
+      "average_flight_duration_secs": 33323.12,
+      "p95_flight_duration_secs": 61648.05
+    },
+    {
+      "destination_city": "Greensboro",
+      "total_arriving_passengers": 426136,
+      "flight_count": 2402,
+      "average_flight_duration_secs": 33236.68,
+      "p95_flight_duration_secs": 61349.0
+    },
+    {
+      "destination_city": "Washington",
+      "total_arriving_passengers": 425000,
+      "flight_count": 2362,
+      "average_flight_duration_secs": 34127.69,
+      "p95_flight_duration_secs": 62098.45
+    },
+    {
+      "destination_city": "Riverside",
+      "total_arriving_passengers": 424885,
+      "flight_count": 2393,
+      "average_flight_duration_secs": 33734.01,
+      "p95_flight_duration_secs": 61677.6
+    },
+    {
+      "destination_city": "Plano",
+      "total_arriving_passengers": 424785,
+      "flight_count": 2393,
+      "average_flight_duration_secs": 33295.73,
+      "p95_flight_duration_secs": 61767.0
+    },
+    {
+      "destination_city": "Miami",
+      "total_arriving_passengers": 424041,
+      "flight_count": 2377,
+      "average_flight_duration_secs": 33722.28,
+      "p95_flight_duration_secs": 61734.6
+    },
+    {
+      "destination_city": "Santa Clarita",
+      "total_arriving_passengers": 423942,
+      "flight_count": 2435,
+      "average_flight_duration_secs": 32940.82,
+      "p95_flight_duration_secs": 61094.2
+    },
+    {
+      "destination_city": "Pittsburgh",
+      "total_arriving_passengers": 423814,
+      "flight_count": 2362,
+      "average_flight_duration_secs": 32776.87,
+      "p95_flight_duration_secs": 61646.35
+    },
+    {
+      "destination_city": "Gainesville",
+      "total_arriving_passengers": 423773,
+      "flight_count": 2397,
+      "average_flight_duration_secs": 32582.52,
+      "p95_flight_duration_secs": 61105.6
+    },
+    {
+      "destination_city": "Denton",
+      "total_arriving_passengers": 423483,
+      "flight_count": 2388,
+      "average_flight_duration_secs": 33176.44,
+      "p95_flight_duration_secs": 61707.8
+    },
+    {
+      "destination_city": "Seattle",
+      "total_arriving_passengers": 423482,
+      "flight_count": 2390,
+      "average_flight_duration_secs": 33439.47,
+      "p95_flight_duration_secs": 61718.0
+    },
+    {
+      "destination_city": "Wichita",
+      "total_arriving_passengers": 422996,
+      "flight_count": 2381,
+      "average_flight_duration_secs": 33450.33,
+      "p95_flight_duration_secs": 61975.0
+    },
+    {
+      "destination_city": "Shreveport",
+      "total_arriving_passengers": 422928,
+      "flight_count": 2387,
+      "average_flight_duration_secs": 33029.41,
+      "p95_flight_duration_secs": 61487.6
+    },
+    {
+      "destination_city": "Spokane",
+      "total_arriving_passengers": 422737,
+      "flight_count": 2426,
+      "average_flight_duration_secs": 33371.87,
+      "p95_flight_duration_secs": 61750.75
+    },
+    {
+      "destination_city": "Grand Rapids",
+      "total_arriving_passengers": 421900,
+      "flight_count": 2399,
+      "average_flight_duration_secs": 33156.4,
+      "p95_flight_duration_secs": 61164.3
+    },
+    {
+      "destination_city": "Las Vegas",
+      "total_arriving_passengers": 421294,
+      "flight_count": 2381,
+      "average_flight_duration_secs": 33746.92,
+      "p95_flight_duration_secs": 61575.0
+    },
+    {
+      "destination_city": "Gilbert",
+      "total_arriving_passengers": 421207,
+      "flight_count": 2355,
+      "average_flight_duration_secs": 33387.68,
+      "p95_flight_duration_secs": 61492.1
+    }
+  ],
+  "maximum_passenger_balance": {
+    "city": "McAllen",
+    "remaining_passengers": 43081
+  },
+  "minimum_passenger_balance": {
+    "city": "Omaha",
+    "remaining_passengers": -35173
+  },
+  "passenger_balance_definition": "arrivals minus departures, using clean records only",
+  "p95_definition": "linear interpolation"
+}

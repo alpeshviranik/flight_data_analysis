@@ -1,0 +1,422 @@
+[
+  {
+    "date": "2026-03-31",
+    "origin_city": "Honolulu",
+    "destination_city": "Chandler",
+    "flight_duration_secs": 35071,
+    "number_of_passengers_on_board": 202
+  },
+  {
+    "date": "2026-11-02",
+    "origin_city": "Cincinnati",
+    "destination_city": "Phoenix",
+    "flight_duration_secs": 49297,
+    "number_of_passengers_on_board": 228
+  },
+  {
+    "date": "2026-03-22",
+    "origin_city": "Vancouver",
+    "destination_city": "Birmingham",
+    "flight_duration_secs": 37151,
+    "number_of_passengers_on_board": 327
+  },
+  {
+    "date": "2026-09-15",
+    "origin_city": "Tulsa",
+    "destination_city": "Athens",
+    "flight_duration_secs": 10296,
+    "number_of_passengers_on_board": 236
+  },
+  {
+    "date": "2026-02-08",
+    "origin_city": "Las Vegas",
+    "destination_city": "Fontana",
+    "flight_duration_secs": 63031,
+    "number_of_passengers_on_board": 209
+  },
+  {
+    "date": "2026-03-09",
+    "origin_city": "Gilbert",
+    "destination_city": "Salt Lake City",
+    "flight_duration_secs": 11020,
+    "number_of_passengers_on_board": 12
+  },
+  {
+    "date": "2026-02-16",
+    "origin_city": "Louisville",
+    "destination_city": "Santa Ana",
+    "flight_duration_secs": 59959,
+    "number_of_passengers_on_board": 292
+  },
+  {
+    "date": "2026-02-10",
+    "origin_city": "Chesapeake",
+    "destination_city": "Tulsa",
+    "flight_duration_secs": 62530,
+    "number_of_passengers_on_board": 176
+  },
+  {
+    "date": "2026-01-28",
+    "origin_city": "Colorado Springs",
+    "destination_city": "Salt Lake City",
+    "flight_duration_secs": 52534,
+    "number_of_passengers_on_board": 40
+  },
+  {
+    "date": "2026-01-28",
+    "origin_city": "Montgomery",
+    "destination_city": "Madison",
+    "flight_duration_secs": 55411,
+    "number_of_passengers_on_board": 243
+  },
+  {
+    "date": "2026-02-07",
+    "origin_city": "Akron",
+    "destination_city": "McKinney",
+    "flight_duration_secs": 47777,
+    "number_of_passengers_on_board": 53
+  },
+  {
+    "date": "2026-09-20",
+    "origin_city": "Cape Coral",
+    "destination_city": "Phoenix",
+    "flight_duration_secs": 25400,
+    "number_of_passengers_on_board": 103
+  },
+  {
+    "date": "2026-09-18",
+    "origin_city": "Cincinnati",
+    "destination_city": "Montgomery",
+    "flight_duration_secs": 59508,
+    "number_of_passengers_on_board": 138
+  },
+  {
+    "date": "2026-10-12",
+    "origin_city": "Toledo",
+    "destination_city": "Naperville",
+    "flight_duration_secs": 11763,
+    "number_of_passengers_on_board": 47
+  },
+  {
+    "date": "2026-08-12",
+    "origin_city": "Naperville",
+    "destination_city": "Cincinnati",
+    "flight_duration_secs": 4459,
+    "number_of_passengers_on_board": 165
+  },
+  {
+    "date": "2026-09-23",
+    "origin_city": "Albuquerque",
+    "destination_city": "Oklahoma City",
+    "flight_duration_secs": 34972,
+    "number_of_passengers_on_board": 257
+  },
+  {
+    "date": "2026-07-20",
+    "origin_city": "Salem",
+    "destination_city": "Fremont",
+    "flight_duration_secs": 57447,
+    "number_of_passengers_on_board": 13
+  },
+  {
+    "date": "2026-03-27",
+    "origin_city": "Fontana",
+    "destination_city": "Tulsa",
+    "flight_duration_secs": 64114,
+    "number_of_passengers_on_board": 140
+  },
+  {
+    "date": "2026-12-10",
+    "origin_city": "Orlando",
+    "destination_city": "Worcester",
+    "flight_duration_secs": 10604,
+    "number_of_passengers_on_board": 231
+  },
+  {
+    "date": "2026-08-12",
+    "origin_city": "Norfolk",
+    "destination_city": "Denver",
+    "flight_duration_secs": 58909,
+    "number_of_passengers_on_board": 251
+  },
+  {
+    "date": "2026-08-21",
+    "origin_city": "Akron",
+    "destination_city": "Overland Park",
+    "flight_duration_secs": 20319,
+    "number_of_passengers_on_board": 323
+  },
+  {
+    "date": "2026-07-12",
+    "origin_city": "Santa Ana",
+    "destination_city": "Amarillo",
+    "flight_duration_secs": 49200,
+    "number_of_passengers_on_board": 24
+  },
+  {
+    "date": "2026-08-09",
+    "origin_city": "Lansing",
+    "destination_city": "Sarasota",
+    "flight_duration_secs": 13920,
+    "number_of_passengers_on_board": 16
+  },
+  {
+    "date": "2025-12-16",
+    "origin_city": "Naperville",
+    "destination_city": "Denver",
+    "flight_duration_secs": 40816,
+    "number_of_passengers_on_board": 310
+  },
+  {
+    "date": "2026-11-06",
+    "origin_city": "Baltimore",
+    "destination_city": "Spokane",
+    "flight_duration_secs": 34790,
+    "number_of_passengers_on_board": 218
+  },
+  {
+    "date": "2026-10-01",
+    "origin_city": "Oxnard",
+    "destination_city": "Plano",
+    "flight_duration_secs": 37553,
+    "number_of_passengers_on_board": 107
+  },
+  {
+    "date": "2026-05-22",
+    "origin_city": "Baltimore",
+    "destination_city": "St. Louis",
+    "flight_duration_secs": 64406,
+    "number_of_passengers_on_board": 268
+  },
+  {
+    "date": "2026-02-10",
+    "origin_city": "Irvine",
+    "destination_city": "New York",
+    "flight_duration_secs": 49113,
+    "number_of_passengers_on_board": 252
+  },
+  {
+    "date": "2026-04-25",
+    "origin_city": "Sacramento",
+    "destination_city": "Fontana",
+    "flight_duration_secs": 57451,
+    "number_of_passengers_on_board": 316
+  },
+  {
+    "date": "2026-11-20",
+    "origin_city": "Sarasota",
+    "destination_city": "Santa Ana",
+    "flight_duration_secs": 52750,
+    "number_of_passengers_on_board": 289
+  },
+  {
+    "date": "2026-10-21",
+    "origin_city": "Rockford",
+    "destination_city": "Cape Coral",
+    "flight_duration_secs": 25351,
+    "number_of_passengers_on_board": 277
+  },
+  {
+    "date": "2026-07-30",
+    "origin_city": "Greensboro",
+    "destination_city": "Madison",
+    "flight_duration_secs": 14873,
+    "number_of_passengers_on_board": 327
+  },
+  {
+    "date": "2026-06-11",
+    "origin_city": "Gilbert",
+    "destination_city": "San Jose",
+    "flight_duration_secs": 56362,
+    "number_of_passengers_on_board": 106
+  },
+  {
+    "date": "2026-08-12",
+    "origin_city": "Vancouver",
+    "destination_city": "Amarillo",
+    "flight_duration_secs": 9705,
+    "number_of_passengers_on_board": 48
+  },
+  {
+    "date": "2026-07-15",
+    "origin_city": "Aurora",
+    "destination_city": "Little Rock",
+    "flight_duration_secs": 35957,
+    "number_of_passengers_on_board": 261
+  },
+  {
+    "date": "2026-11-12",
+    "origin_city": "Colorado Springs",
+    "destination_city": "Cedar Rapids",
+    "flight_duration_secs": 43073,
+    "number_of_passengers_on_board": 110
+  },
+  {
+    "date": "2026-10-02",
+    "origin_city": "Boulder",
+    "destination_city": "Denver",
+    "flight_duration_secs": 4385,
+    "number_of_passengers_on_board": 114
+  },
+  {
+    "date": "2026-04-08",
+    "origin_city": "Charlotte",
+    "destination_city": "Oklahoma City",
+    "flight_duration_secs": 54799,
+    "number_of_passengers_on_board": 332
+  },
+  {
+    "date": "2026-04-26",
+    "origin_city": "St. Louis",
+    "destination_city": "Arlington",
+    "flight_duration_secs": 37590,
+    "number_of_passengers_on_board": 277
+  },
+  {
+    "date": "2026-11-03",
+    "origin_city": "Vancouver",
+    "destination_city": "Baltimore",
+    "flight_duration_secs": 17962,
+    "number_of_passengers_on_board": 3
+  },
+  {
+    "date": "2026-06-26",
+    "origin_city": "Fort Lauderdale",
+    "destination_city": "Cape Coral",
+    "flight_duration_secs": 16375,
+    "number_of_passengers_on_board": 208
+  },
+  {
+    "date": "2026-07-29",
+    "origin_city": "Houston",
+    "destination_city": "Laredo",
+    "flight_duration_secs": 23389,
+    "number_of_passengers_on_board": 44
+  },
+  {
+    "date": "2026-04-16",
+    "origin_city": "El Paso",
+    "destination_city": "Amarillo",
+    "flight_duration_secs": 21174,
+    "number_of_passengers_on_board": 9
+  },
+  {
+    "date": "2026-12-02",
+    "origin_city": "Bellevue",
+    "destination_city": "Glendale",
+    "flight_duration_secs": 63642,
+    "number_of_passengers_on_board": 106
+  },
+  {
+    "date": "2026-03-19",
+    "origin_city": "Oklahoma City",
+    "destination_city": "Denton",
+    "flight_duration_secs": 3624,
+    "number_of_passengers_on_board": 310
+  },
+  {
+    "date": "2026-07-26",
+    "origin_city": "Salem",
+    "destination_city": "Oklahoma City",
+    "flight_duration_secs": 21752,
+    "number_of_passengers_on_board": 264
+  },
+  {
+    "date": "2026-09-01",
+    "origin_city": "Spokane",
+    "destination_city": "San Francisco",
+    "flight_duration_secs": 45177,
+    "number_of_passengers_on_board": 332
+  },
+  {
+    "date": "2026-11-09",
+    "origin_city": "Cedar Rapids",
+    "destination_city": "St. Louis",
+    "flight_duration_secs": 17745,
+    "number_of_passengers_on_board": 270
+  },
+  {
+    "date": "2026-08-10",
+    "origin_city": "Buffalo",
+    "destination_city": "Lexington",
+    "flight_duration_secs": 54852,
+    "number_of_passengers_on_board": 256
+  },
+  {
+    "date": "2026-09-09",
+    "origin_city": "San Francisco",
+    "destination_city": "Las Vegas",
+    "flight_duration_secs": 23207,
+    "number_of_passengers_on_board": 218
+  },
+  {
+    "date": "2026-12-13",
+    "origin_city": "Dallas",
+    "destination_city": "Boise",
+    "flight_duration_secs": 41863,
+    "number_of_passengers_on_board": 260
+  },
+  {
+    "date": "2026-11-09",
+    "origin_city": "Athens",
+    "destination_city": "Los Angeles",
+    "flight_duration_secs": 37339,
+    "number_of_passengers_on_board": 147
+  },
+  {
+    "date": "2026-01-13",
+    "origin_city": "Kansas City",
+    "destination_city": "Cedar Rapids",
+    "flight_duration_secs": 51481,
+    "number_of_passengers_on_board": 47
+  },
+  {
+    "date": "2026-04-24",
+    "origin_city": "Memphis",
+    "destination_city": "Sacramento",
+    "flight_duration_secs": 20988,
+    "number_of_passengers_on_board": 234
+  },
+  {
+    "date": "2026-08-01",
+    "origin_city": "West Palm Beach",
+    "destination_city": "Denver",
+    "flight_duration_secs": 23064,
+    "number_of_passengers_on_board": 158
+  },
+  {
+    "date": "2026-03-18",
+    "origin_city": "Charleston",
+    "destination_city": "San Diego",
+    "flight_duration_secs": 19708,
+    "number_of_passengers_on_board": 226
+  },
+  {
+    "date": "2026-03-01",
+    "origin_city": "Worcester",
+    "destination_city": "Burlington",
+    "flight_duration_secs": 62840,
+    "number_of_passengers_on_board": 17
+  },
+  {
+    "date": "2026-11-21",
+    "origin_city": "Orlando",
+    "destination_city": "Boulder",
+    "flight_duration_secs": 20352,
+    "number_of_passengers_on_board": 255
+  },
+  {
+    "date": "2026-11-17",
+    "origin_city": "Tampa",
+    "destination_city": "Sacramento",
+    "flight_duration_secs": 44216,
+    "number_of_passengers_on_board": 239
+  },
+  {
+    "date": "2026-07-10",
+    "origin_city": "Richmond",
+    "destination_city": "Ann Arbor",
+    "flight_duration_secs": 57762,
+    "number_of_passengers_on_board": 94
+  }
+]
